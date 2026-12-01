@@ -27,7 +27,7 @@ except Exception:
         pass
 
 APP_NAME = "Docházka MOP"
-APP_VERSION = "0.6.0"
+APP_VERSION = "0.6.1"
 UPDATE_REPO = "a-linka/doch-zka-app"
 
 DEFAULT_YEAR = 2026
@@ -574,8 +574,8 @@ class AttendanceApp(tk.Tk):
 
         canvas = tk.Canvas(frame, highlightthickness=0, bg=self.c_surface, yscrollincrement=28)
         canvas._wheel_target = True
-        vs = ttk.Scrollbar(frame, orient="vertical", command=canvas.yview)
-        hs = ttk.Scrollbar(frame, orient="horizontal", command=canvas.xview)
+        vs = tk.Scrollbar(frame, orient="vertical", command=canvas.yview)
+        hs = tk.Scrollbar(frame, orient="horizontal", command=canvas.xview)
         inner = tk.Frame(canvas, bg=self.c_surface, padx=10, pady=10)
         
         inner.bind("<Configure>", lambda e: canvas.configure(scrollregion=canvas.bbox("all")))
